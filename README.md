@@ -1,4 +1,3 @@
-## upGrad E‑Learning Platform (ASP.NET Core 8 + EF Core)
 
 ### What you get
 - **4 UI pages** (Razor Pages + Bootstrap): `Dashboard`, `Courses`, `Quiz`, `Profile`
