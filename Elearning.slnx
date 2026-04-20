@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Elearning.Core/Elearning.Core.csproj" />
+  <Project Path="Elearning.Infrastructure/Elearning.Infrastructure.csproj" />
+  <Project Path="Elearning.Tests/Elearning.Tests.csproj" />
+  <Project Path="Elearning.Web/Elearning.Web.csproj" />
+</Solution>
